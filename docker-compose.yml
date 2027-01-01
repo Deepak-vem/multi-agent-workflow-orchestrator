@@ -1,0 +1,11 @@
+services:
+  multi-agent-workflow-orchestrator:
+    build: .
+    image: multi-agent-workflow-orchestrator:latest
+    ports:
+      - "8000:8000"
+    environment:
+      MULTI_AGENT_WORKFLOW_ORCHESTRATOR_HOST: "0.0.0.0"
+      MULTI_AGENT_WORKFLOW_ORCHESTRATOR_PORT: "8000"
+      MULTI_AGENT_WORKFLOW_ORCHESTRATOR_LOG_LEVEL: "INFO"
+    restart: unless-stopped
